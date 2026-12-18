@@ -1,0 +1,23 @@
+﻿  SceneManager.cpp
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(223,16): warning C4018: '<': signed/unsigned mismatch
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(610,25): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(746,26): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(746,20): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(854,25): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(854,21): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(854,17): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(890,25): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(890,21): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(890,17): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(926,33): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(961,33): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(995,33): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(1029,33): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(1064,33): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(1101,33): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(1137,33): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(1173,33): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(1208,33): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(1245,33): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(1280,32): warning C4305: 'argument': truncation from 'double' to 'float'
+  7-1_FinalProjectMilestones.vcxproj -> C:\Users\galle\Downloads\CS330Contentupdated\CS330Content\Projects\7-1_FinalProjectMilestones\Debug\7-1_FinalProjectMilestones.exe
